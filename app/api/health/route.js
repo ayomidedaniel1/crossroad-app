@@ -1,6 +1,8 @@
 import decisions from "@/data/sample-decisions.json";
 import { whatWouldFlip, flipStrategy } from "@/lib/flip";
 
+export const dynamic = "force-dynamic";
+
 export async function GET () {
   try {
     const t0 = performance.row();
@@ -21,4 +23,3 @@ export async function GET () {
     );
   }
 }
-export const dynamic = "force-dynamic";
