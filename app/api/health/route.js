@@ -5,7 +5,7 @@ export const dynamic = "force-dynamic";
 
 export async function GET () {
   try {
-    const t0 = performance.row();
+    const t0 = performance.now();
     const result = whatWouldFlip(decisions[0]);
     if (!result?.flips?.length) {
       throw new Error("empty result");
