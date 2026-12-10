@@ -21,4 +21,3 @@ Needs `DATABASE_URL` in `.env.local` (see `.env.example`).
 ## TODO
 - tests
 - dark mode
- 
