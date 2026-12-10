@@ -1,5 +1,5 @@
 strategy, successful_pct, p50_ms, p95_ms,max_ms,peak_heap_mb,peak_rss_mb,restarts,answer_key,within_limits 
-original, 61.3, 3424, 10410, 15405,257.0,339.3,1, pass, no 
+original, 61.3, 3251, 10280, 14589,256.6,342.0,1, pass, no 
 bounded-cache, 100, 2100, 4800, 6200,95.3,210.7, 0, pass, no 
 direct, 100, 164,291,566,62.1,180.4,0,pass,yes 
 direct-cached, 100, 158, 285, 540,64.8, 183.9,0,pass,yes
